@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSHFS Remote Command Bridge"
+  short_description: "Bridge debug commands back to the source host."
+  default_prompt: "Use $sshfs-remote-command-bridge to decide whether project commands should run locally or be sent back to the source host via sshcmd.sh."
